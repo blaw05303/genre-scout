@@ -10,7 +10,6 @@ My app answers three questions:
 1. **Quality:** Which genres have the best rated games, and what do the best-rated games in those genres have in common? 
 2. **Room to grow:** Which genres have many players but few games?
 3. **Price:** In the most promising genres, what price do the best-rated games charge?
-4. **Timing:** Which genres have the most top games released in recent years, so the studio can tell growing genres from fading ones?
 
 ## Data
 The [Steam Games Dataset](https://www.kaggle.com/datasets/artermiloff/steam-games-dataset) on Kaggle, collected in March 2025. The dataset is shared under the MIT License by its creator, artermiloff. This repo uses `steam_games.csv`, a smaller file made for the course: the 1,000 games with the most reviews.
